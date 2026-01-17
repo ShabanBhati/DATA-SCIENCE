@@ -1,0 +1,21 @@
+## INPUT FROM THE USER
+
+#1 total rent
+#2 total food ordered for snacking
+#3 electricity units spend
+#4 charge per uniT
+
+##OUTPUT
+
+#total amount you have to pay is
+
+rent = int(input("Enter Your hostel/flat rent = "))
+food = int(input("Enter the amount of food order = "))
+electricity_spend =int(input("Enter the amount of electricity spend = "))
+charge_per_unit = int(input("Enter the amount of charge per unit = "))
+persons = int(input("Enter the number of persons living in flat/room= "))
+
+total_bill = electricity_spend + charge_per_unit
+output = (food + rent + total_bill) // persons
+
+print("each person will pay = ",output)
